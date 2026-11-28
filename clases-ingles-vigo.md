@@ -24,7 +24,7 @@ Sin tarjeta · Sin compromiso
 
 - Sin tarjeta ni compromiso
 
-100% online · profesores con base en Vigo ## ¿Qué son las clases de inglés en Vigo de My English Spot? Son clases de inglés online impartidas por Rocío, profesora con base en Vigo. Las clases son 100% por videollamada: puedes tenerlas desde casa, desde la oficina o desde donde estés, sin desplazarte al centro de Vigo ni perder tiempo en desplazamientos.
+100% online · profesores con base en Vigo ## ¿Qué son las clases de inglés en Vigo de My English Spot? Son clases de inglés online impartidas por Rocío, profesora con base en Vigo. Las clases son 100% por videollamada: puedes tenerlas desde casa, desde la oficina o desde donde estés, sin desplazarte al centro de Vigo ni perder tiempo en desplazamientos. La sede está en la Avenida Florida 39, así que si buscas una academia de inglés en La Florida o en los barrios de alrededor, puedes empezar sin moverte de casa.
 
 El formato es flexible: clases individuales 1 a 1 completamente personalizadas, o [grupos reducidos de máximo 5 personas](https://www.myenglishspotclasses.com/clases-ingles-grupales-online) del mismo nivel. El contenido se adapta a tu objetivo: conversación fluida, gramática, preparación del Cambridge FCE o CAE, IELTS, inglés para el trabajo, o una combinación de lo que necesites.
 
