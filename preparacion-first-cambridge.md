@@ -229,7 +229,7 @@ Preguntas frecuentes
 
 ¿Cuánto tiempo necesito para preparar el FCE desde cero?
 
-Depende de tu nivel de partida. Si ya tienes un B1 sólido, entre 3 y 6 meses de preparación intensiva son suficientes para estar listo. En la clase de diagnóstico gratuita evaluamos tu nivel real y te damos una estimación honesta de lo que necesitas para tu fecha de examen.
+Depende de tu nivel de partida. Si ya tienes un B1 sólido, entre 6 y 9 meses de preparación intensiva son suficientes para estar listo. En la clase de diagnóstico gratuita evaluamos tu nivel real y te damos una estimación honesta de lo que necesitas para tu fecha de examen.
 
 ¿Qué nivel necesito para empezar a preparar el FCE?
 

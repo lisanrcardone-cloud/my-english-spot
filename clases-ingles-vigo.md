@@ -176,7 +176,7 @@ Las clases son 100% online por videollamada. La academia tiene base en Vigo pero
 
 ¿Cuánto tiempo se tarda en preparar el First Certificate (FCE) con un tutor en Vigo?
 
-Con un nivel B1 consolidado, la preparación del Cambridge B2 First suele llevar entre 4 y 6 meses estudiando a partir de 2 horas semanales con el tutor más práctica autónoma. Desde un nivel inferior el proceso puede extenderse, aproximadamente, a 8–12 meses, aunque el proceso de cada alumno se enfoca particularmente a sus necesidades. Más detalles en nuestra página de [preparación FCE online](https://www.myenglishspotclasses.com/preparacion-first-cambridge).
+Con un nivel B1 consolidado, la preparación del Cambridge B2 First suele llevar entre 6 y 9 meses estudiando a partir de 2 horas semanales con el tutor más práctica autónoma. Desde un nivel inferior el proceso puede extenderse, aproximadamente, a 8–12 meses, aunque el proceso de cada alumno se enfoca particularmente a sus necesidades. Más detalles en nuestra página de [preparación FCE online](https://www.myenglishspotclasses.com/preparacion-first-cambridge).
 
 ¿Preparáis también el IELTS en Vigo?
 
