@@ -12,7 +12,7 @@ Por Rocío Denti
 6 de julio de 2026
 6 min de lectura
 
-Respuesta corta: entre 3 y 6 meses , según tu nivel de partida. Con un B1 sólido y 2-3 clases por semana, 6-9 meses suelen bastar. Partiendo de A2 alto o un B1 flojo, lo realista son 5-6 meses. Aquí tienes el desglose por nivel para calcular tu propia convocatoria.
+Respuesta corta: entre 3 y 9 meses , según tu nivel de partida. Con un B1 sólido y 2-3 clases por semana, 6-9 meses suelen bastar. Partiendo de A2 alto o un B1 flojo, lo realista son 5-6 meses. Aquí tienes el desglose por nivel para calcular tu propia convocatoria.
 
 ## Por qué "cuánto se tarda" depende de tu punto de partida, no del examen
 
