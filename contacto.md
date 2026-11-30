@@ -6,7 +6,7 @@ Academia de inglés online con sede en Vigo, Galicia · Última actualización: 
 
 ## 1. Email
 
-La forma más directa de contactar con My English Spot es por correo electrónico: [info@myenglishspotclasses.com](mailto:info@myenglishspotclasses.com). Rocío responde personalmente las consultas sobre clases, niveles, exámenes oficiales y disponibilidad.
+La forma más directa de contactar con My English Spot es por correo electrónico: [info@myenglishspotclasses.com](mailto:info@myenglishspotclasses.com). Rocío responde personalmente las consultas sobre clases, niveles, exámenes oficiales y disponibilidad. Si lo prefieres, también puedes [llamar por teléfono](tel:+34678703017).
 
 ## 2. Horario de atención
 
