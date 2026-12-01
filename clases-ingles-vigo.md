@@ -62,7 +62,7 @@ Un programa completo, desde el diagnóstico hasta que consigas tu objetivo.
 
 Clase de diagnóstico gratuita
 
-Evaluamos tu nivel real, entendemos qué quieres conseguir y diseñar el plan más adecuado. Sin tarjeta, sin compromiso.
+Evaluamos tu nivel real, entendemos qué quieres conseguir y diseñamos el plan más adecuado. Sin tarjeta, sin compromiso.
 
 2
 
@@ -184,7 +184,7 @@ Sí. Además del Cambridge B2 First (FCE) y el C1 Advanced (CAE), Rocío prepara
 
 ¿Qué nivel de inglés necesito para empezar las clases?
 
-No hay nivel mínimo. Trabajamos desde A2 (principiante-intermedio) hasta C1 avanzado. En la primera clase gratuita hacemos una evaluación rápida para identificar exactamente en qué punto estás y qué pasos necesitas para llegar a tu objetivo, ya sea hablar con soltura, subir de nivel o aprobar un examen oficial.
+No hay nivel mínimo. Trabajamos desde principiantes absolutos (A1) hasta C1 avanzado. En la primera clase gratuita hacemos una evaluación rápida para identificar exactamente en qué punto estás y qué pasos necesitas para llegar a tu objetivo, ya sea hablar con soltura, subir de nivel o aprobar un examen oficial.
 
 ¿Preparáis exámenes de la EOI (Escola Oficial de Idiomas)?
 
