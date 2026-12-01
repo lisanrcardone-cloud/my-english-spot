@@ -72,7 +72,7 @@ Un programa completo, desde el diagnóstico hasta el día que termina el verano.
 
 Clase de diagnóstico gratuita
 
-Evaluamos tu nivel real, entendemos tu objetivo y diseñar el plan intensivo más adecuado. Sin tarjeta, sin compromiso.
+Evaluamos tu nivel real, entendemos tu objetivo y diseñamos el plan intensivo más adecuado. Sin tarjeta, sin compromiso.
 
 2
 
