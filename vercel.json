@@ -33,10 +33,6 @@
       "destination": "/preparacion-first-cambridge.html"
     },
     {
-      "source": "/clases-ingles-verano",
-      "destination": "/clases-ingles-verano.html"
-    },
-    {
       "source": "/politica-cookies",
       "destination": "/politica-cookies.html"
     },
@@ -139,8 +135,13 @@
     },
     {
       "source": "/clases-ingles-verano.html",
-      "destination": "/clases-ingles-verano",
-      "permanent": true
+      "destination": "/clases-ingles-grupales-online",
+      "permanent": false
+    },
+    {
+      "source": "/clases-ingles-verano",
+      "destination": "/clases-ingles-grupales-online",
+      "permanent": false
     },
     {
       "source": "/niveles-ingles-examenes.html",
