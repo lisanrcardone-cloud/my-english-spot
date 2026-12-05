@@ -1,13 +1,17 @@
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 const MAX_FIELD_LEN = 100;
 
-// Rate limit best-effort en memoria: no persiste entre instancias/cold starts
-// de Vercel, pero corta los intentos automatizados más obvios (ráfagas desde
-// la misma instancia caliente). Para un límite real por IP hace falta un
-// store compartido (p.ej. Upstash Redis) — pendiente de decisión, ver informe.
+// Rate limit en dos capas. 1) Upstash Redis (REST, mismas variables que
+// api/evento.js): límite real por IP compartido entre instancias, 5 envíos por
+// 10 min con clave rl:subscribe:<ip>. 2) Si Upstash no está configurado o falla
+// (timeout 1,5 s), se usa el límite best-effort en memoria de siempre: nunca
+// se bloquea el formulario por un fallo del store.
 const hits = new Map();
 const WINDOW_MS = 60_000;
 const MAX_PER_WINDOW = 5;
+const RL_MAX = 5;
+const RL_TTL_SECONDS = 600;
+const RL_TIMEOUT_MS = 1500;
 
 // Flujos "fire-and-forget" de app.js: no muestran error al usuario porque la
 // conversión real ya quedó registrada por otro canal (calendario/WhatsApp).
@@ -29,7 +33,7 @@ async function notifyTelegram(text) {
   }
 }
 
-function isRateLimited(ip) {
+function isRateLimitedMemory(ip) {
   const now = Date.now();
   const entry = hits.get(ip) || { count: 0, start: now };
   if (now - entry.start > WINDOW_MS) {
@@ -39,6 +43,41 @@ function isRateLimited(ip) {
   entry.count += 1;
   hits.set(ip, entry);
   return entry.count > MAX_PER_WINDOW;
+}
+
+// INCR + EXPIRE NX en un solo pipeline: la clave nunca queda sin TTL aunque la
+// petición se corte, y el TTL solo se fija en la primera visita de la ventana.
+async function upstashIncr(url, token, key, signal) {
+  const response = await fetch(url.replace(/\/+$/, '') + '/pipeline', {
+    method: 'POST',
+    headers: { Authorization: 'Bearer ' + token, 'content-type': 'application/json' },
+    body: JSON.stringify([['INCR', key], ['EXPIRE', key, RL_TTL_SECONDS, 'NX']]),
+    signal
+  });
+  if (!response || !response.ok) throw new Error('upstash status ' + (response && response.status));
+  const data = await response.json();
+  const item = Array.isArray(data) ? data[0] : null;
+  if (!item || item.error !== undefined || typeof item.result !== 'number') throw new Error('upstash respuesta inesperada');
+  return item.result;
+}
+
+// true = pasado el límite. Ante cualquier fallo de Upstash cae al límite en memoria.
+async function isRateLimited(ip) {
+  const url = process.env.KV_REST_API_URL || process.env.UPSTASH_REDIS_REST_URL;
+  const token = process.env.KV_REST_API_TOKEN || process.env.UPSTASH_REDIS_REST_TOKEN;
+  if (!url || !token) return isRateLimitedMemory(ip);
+
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), RL_TIMEOUT_MS);
+  try {
+    const count = await upstashIncr(url, token, 'rl:subscribe:' + ip, controller.signal);
+    return count > RL_MAX;
+  } catch (err) {
+    console.error('subscribe: Upstash no disponible, límite en memoria', err && err.name);
+    return isRateLimitedMemory(ip);
+  } finally {
+    clearTimeout(timer);
+  }
 }
 
 function clean(value) {
@@ -52,7 +91,7 @@ module.exports = async function handler(req, res) {
   }
 
   const ip = (req.headers['x-forwarded-for'] || '').split(',')[0].trim() || req.socket?.remoteAddress || 'unknown';
-  if (isRateLimited(ip)) {
+  if (await isRateLimited(ip)) {
     return res.status(429).json({ error: 'too many requests' });
   }
 
