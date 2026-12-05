@@ -47,3 +47,17 @@ Resta las semanas que quedan hasta tu convocatoria y compáralas con el rango de
 - [Cuánto se tarda en preparar el First Certificate (FCE) según tu nivel](https://www.myenglishspotclasses.com/blog/cuanto-se-tarda-en-preparar-first-certificate)
 
 - [Cuánto se tarda en preparar el Aptis según tu nivel de partida](https://www.myenglishspotclasses.com/blog/cuanto-se-tarda-en-preparar-aptis)
+
+## Preguntas frecuentes
+
+### ¿Cuánto se tarda en preparar el IELTS?
+
+Depende de tu nivel de partida y de la banda objetivo. Como referencia, subir 0.5 puntos de banda suele necesitar entre 6 y 10 semanas de trabajo constante con 2 clases semanales. Llegar a bandas altas (7.0+) desde un nivel de partida bajo puede llevar varios meses.
+
+### ¿Cuánto se tarda en subir de banda 5.5 a 6.5 en el IELTS?
+
+Subir un punto completo de banda (por ejemplo de 5.5 a 6.5) suele necesitar entre 12 y 20 semanas de preparación constante, dependiendo de tu punto de partida real dentro de la banda 5.5 y de cuántas horas dediques cada semana.
+
+### ¿Cuántas horas a la semana hay que estudiar para el IELTS?
+
+Entre 4 y 6 horas semanales combinando la clase con profesor, práctica de Listening y Reading cronometrada, y Writing corregido con los criterios oficiales de banda.
