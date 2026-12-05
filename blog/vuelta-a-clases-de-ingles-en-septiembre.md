@@ -45,3 +45,21 @@ Si tu objetivo es recuperar soltura conversacional y volver a acostumbrar el oí
 - [Clases de inglés en grupo o individuales: ¿cuál elegir?](https://www.myenglishspotclasses.com/blog/clases-ingles-grupales-o-individuales)
 
 - [Cuánto se tarda en preparar el First Certificate (FCE) según tu nivel](https://www.myenglishspotclasses.com/blog/cuanto-se-tarda-en-preparar-first-certificate)
+
+## Preguntas frecuentes
+
+### ¿Por qué septiembre es un buen momento para retomar el inglés?
+
+Porque funciona como un segundo enero: la vuelta a la rutina trae la energía para retomar lo que quedó pendiente durante el verano, antes de que el resto de obligaciones del curso ocupen todo el tiempo disponible.
+
+### ¿Es normal sentirse "oxidado" con el inglés después del verano?
+
+Sí, es muy habitual. Después de semanas con menos contacto con el idioma cuesta más hablar o recordar vocabulario, incluso en quien tenía buen nivel antes del verano. No es haber retrocedido de nivel, es falta de práctica reciente.
+
+### ¿Conviene retomar el inglés en grupo o individual?
+
+Depende de lo que busques. El grupo reducido (máximo 5 personas del mismo nivel) suma la práctica de escuchar y responder a otras personas en tiempo real, con el mismo rigor y seguimiento que una clase individual. La clase 1 a 1 avanza más rápido si tu objetivo es muy específico, como un examen con fecha cercana.
+
+### ¿Cómo sé en qué nivel estoy antes de apuntarme a un grupo?
+
+En la clase de prueba gratuita evaluamos tu nivel real (de A2 a C1) y tu disponibilidad horaria, y te ubicamos en el grupo que mejor encaje con ambas cosas. No hace falta que lo sepas de antemano.

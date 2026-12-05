@@ -119,3 +119,21 @@ Si quieres empezar con buen pie, en la [preparación para el First Certificate](
 - [Cuánto se tarda en preparar el First Certificate (FCE) según tu nivel](https://www.myenglishspotclasses.com/blog/cuanto-se-tarda-en-preparar-first-certificate)
 
 - [7 errores que te bajan nota en el Writing del First Certificate (FCE)](https://www.myenglishspotclasses.com/blog/errores-comunes-writing-first-certificate)
+
+## Preguntas frecuentes
+
+### ¿Qué es el B2 First (FCE) y para qué sirve?
+
+El B2 First es un certificado oficial de Cambridge que acredita nivel B2 según el MCER, no caduca, y se usa como requisito de acceso a universidades o programas de posgrado, para ascender o cambiar de trabajo a perfiles internacionales, y para certificar el nivel de inglés de forma oficial.
+
+### ¿Cuánto tiempo necesitas para preparar el FCE?
+
+Depende del nivel de partida: desde B1 sólido, entre 6 y 9 meses con 3-4 horas semanales; desde B2 sin hábito de estudio, 3-4 meses de práctica enfocada en el formato del examen; desde C1 sin certificar, pocas semanas de familiarización con los tipos de pregunta.
+
+### ¿Se puede preparar el FCE sin profesor?
+
+Se puede avanzar mucho por cuenta propia, sobre todo en Reading y Listening, con exámenes de práctica oficiales de Cambridge. Donde más diferencia hace tener un profesor es en Writing, con correcciones reales del criterio del examinador, y en Speaking, practicando el formato en pareja con feedback inmediato.
+
+### ¿Cada cuánto se convoca el examen del FCE?
+
+Cambridge ofrece varias convocatorias al año; en España las fechas más habituales son marzo, junio y noviembre, según el centro examinador de cada ciudad. Se puede presentar tantas veces como se quiera, sin límite de intentos ni penalización por repetir.

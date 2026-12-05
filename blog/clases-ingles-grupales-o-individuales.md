@@ -45,3 +45,17 @@ Resumiendo los cuatro factores: si buscas precio bajo y conversación real con m
 - [Vuelta a las clases de inglés en septiembre: por qué es el mejor momento para retomarlo](https://www.myenglishspotclasses.com/blog/vuelta-a-clases-de-ingles-en-septiembre)
 
 - [7 errores que te bajan nota en el Writing del First Certificate (FCE)](https://www.myenglishspotclasses.com/blog/errores-comunes-writing-first-certificate)
+
+## Preguntas frecuentes
+
+### ¿Es más barato el grupo que la clase individual?
+
+Sí. En la clase grupal compartes la sesión con otras 4 personas como máximo, así que el coste por alumno baja. En la individual, toda la hora es exclusiva para ti, y eso se paga aparte.
+
+### ¿En cuánto tiempo se nota la diferencia entre clase grupal e individual?
+
+Las primeras semanas avanzan a un ritmo parecido en los dos formatos. La diferencia aparece más adelante: en el grupo el avance depende también de tus compañeros, en la individual el ritmo lo marcas solo tú.
+
+### ¿Qué formato conviene si tengo un examen oficial en pocos meses?
+
+Con la fecha cerca, la clase individual suele rendir más: el plan se ajusta cada semana a lo que a ti te falta. Con más margen de tiempo, el grupo también prepara bien un examen oficial.

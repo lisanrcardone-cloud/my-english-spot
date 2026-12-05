@@ -178,6 +178,10 @@ function htmlToMarkdown(html) {
   content = content.replace(/<h1[^>]*>([\s\S]*?)<\/h1>/gi, (m, t) => `\n# ${t.replace(/<[^>]+>/g, '').trim()}\n`);
   content = content.replace(/<h2[^>]*>([\s\S]*?)<\/h2>/gi, (m, t) => `\n## ${t.replace(/<[^>]+>/g, '').trim()}\n`);
   content = content.replace(/<h3[^>]*>([\s\S]*?)<\/h3>/gi, (m, t) => `\n### ${t.replace(/<[^>]+>/g, '').trim()}\n`);
+  // <summary> de las FAQ (<details>) -> ### pregunta.
+  // Solo dentro de <section class="blog-faq">: el resto de páginas con <details> conserva su .md actual.
+  content = content.replace(/<section class="blog-faq">[\s\S]*?<\/section>/gi, (sec) =>
+    sec.replace(/<summary[^>]*>([\s\S]*?)<\/summary>/gi, (m, t) => `\n### ${t.replace(/<[^>]+>/g, '').trim()}\n`));
 
   // 5. Items de lista.
   content = content.replace(/<li[^>]*>([\s\S]*?)<\/li>/gi, (m, t) => `- ${t.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim()}\n`);

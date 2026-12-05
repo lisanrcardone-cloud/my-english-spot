@@ -59,3 +59,17 @@ La forma más rápida es que alguien con los criterios oficiales de Cambridge co
 - [Cómo preparar el CAE (C1 Advanced) desde cero](https://www.myenglishspotclasses.com/blog/como-preparar-el-cae-c1-advanced)
 
 - [Cuánto se tarda en preparar el First Certificate (FCE) según tu nivel](https://www.myenglishspotclasses.com/blog/cuanto-se-tarda-en-preparar-first-certificate)
+
+## Preguntas frecuentes
+
+### ¿Cuánto tengo que escribir en el Writing del FCE?
+
+Entre 140 y 190 palabras por cada una de las dos tareas. Escribir de más no suma puntos y suele introducir más errores; escribir de menos penaliza directamente por Task Achievement.
+
+### ¿Qué es lo que más puntos quita en el Writing del FCE?
+
+No responder a todos los puntos que pide el enunciado (Task Achievement) y usar un registro incorrecto para el tipo de texto pedido (formal/informal) son los dos errores que más bajan la nota, por encima incluso de los errores gramaticales sueltos.
+
+### ¿Se puede aprobar el FCE con errores gramaticales en el Writing?
+
+Sí. El Writing se evalúa por 4 criterios (Contenido, Comunicación, Organización y Lenguaje) y unos pocos errores gramaticales que no dificultan la comprensión no impiden una nota alta si el resto de criterios están bien resueltos.

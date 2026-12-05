@@ -45,3 +45,21 @@ Sigue leyendo
 - [Cuánto se tarda en preparar el CAE (C1 Advanced) para aprobarlo](https://www.myenglishspotclasses.com/blog/cuanto-se-tarda-en-preparar-cae)
 
 - [Cuánto se tarda en preparar el IELTS según tu banda objetivo](https://www.myenglishspotclasses.com/blog/cuanto-se-tarda-en-preparar-ielts)
+
+## Preguntas frecuentes
+
+### ¿Qué diferencia hay entre el FCE, el CAE y el IELTS?
+
+El FCE certifica nivel B2 y el CAE certifica nivel C1, ambos de Cambridge y ninguno caduca. El IELTS no certifica un nivel fijo: da una banda de 0 a 9 que refleja tu nivel real ese día, y lo emiten Cambridge, IDP o el British Council según dónde lo hagas.
+
+### ¿El FCE o el CAE me sirven para trabajar en España?
+
+Sí. Muchas empresas en España piden el B2 (FCE) como requisito para ascender o para ciertos puestos, y el C1 (CAE) para perfiles más exigentes. Al no caducar, son una acreditación permanente en tu currículum.
+
+### ¿Cuándo conviene hacer el IELTS en vez del FCE o el CAE?
+
+Cuando el destino es estudiar o vivir en un país de habla inglesa: la mayoría de universidades piden entre 6.0 y 7.0, y muchos procesos de visado piden entre 5.5 y 6.5. Si el organismo que lo exige pide específicamente IELTS, no sirve presentar el FCE o el CAE en su lugar.
+
+### Ya tengo el FCE, ¿me conviene ir directo al CAE o al IELTS?
+
+Si tu objetivo sigue siendo España o Europa, el CAE es el paso natural: mismo formato de examen, un escalón de nivel por encima. Si lo que necesitas es una banda IELTS para el extranjero, conviene preparar el IELTS directamente en vez de pasar antes por el CAE.

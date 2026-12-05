@@ -47,3 +47,17 @@ Sigue leyendo
 - [7 errores que te bajan nota en el Writing del First Certificate (FCE)](https://www.myenglishspotclasses.com/blog/errores-comunes-writing-first-certificate)
 
 - [Cuánto se tarda en preparar el CAE (C1 Advanced) para aprobarlo](https://www.myenglishspotclasses.com/blog/cuanto-se-tarda-en-preparar-cae)
+
+## Preguntas frecuentes
+
+### ¿Cuánto se tarda en preparar el First Certificate (FCE)?
+
+De media, entre 3 y 9 meses con 2-3 clases por semana, dependiendo de tu nivel de partida. Con nivel B1 sólido suelen bastar 6-9 meses; partiendo de A2 alto, lo realista son 5-6 meses.
+
+### ¿Puedo preparar el FCE en 2 meses?
+
+Solo si ya tienes un B2 flojo y necesitas pulir técnica de examen (timing, Use of English, Writing). Con nivel B1 o inferior, 2 meses no es suficiente para llegar con garantías.
+
+### ¿Cuántas horas a la semana hay que estudiar para el FCE?
+
+Entre 4 y 6 horas semanales combinando clase, práctica de listening/reading y writing corregido, además de la clase con profesor.

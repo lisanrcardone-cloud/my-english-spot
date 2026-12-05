@@ -45,3 +45,17 @@ Resta las semanas que quedan hasta la fecha límite de tu trámite, empresa o ad
 - [Cuánto se tarda en preparar el CAE según tu nivel](https://www.myenglishspotclasses.com/blog/cuanto-se-tarda-en-preparar-cae)
 
 - [¿Cuánto dura el examen Aptis? Tiempos de cada parte](https://www.myenglishspotclasses.com/blog/cuanto-dura-el-examen-aptis)
+
+## Preguntas frecuentes
+
+### ¿Cuánto se tarda en preparar el Aptis?
+
+Depende de tu nivel de partida y del nivel CEFR que necesites acreditar. Como referencia, con 2 clases semanales, subir un nivel completo (por ejemplo de B1 a B2) suele necesitar entre 2 y 4 meses.
+
+### ¿Qué nivel necesito para empezar a preparar el Aptis?
+
+El Aptis cubre desde A1 hasta C, así que se puede empezar a preparar desde niveles iniciales. En la clase de prueba se evalúa tu nivel real y el nivel CEFR objetivo que necesitas para tu trámite o proceso concreto.
+
+### ¿Cuántas horas a la semana hay que estudiar para el Aptis?
+
+Entre 4 y 6 horas semanales combinando la clase con profesor y práctica de los 5 componentes del examen: Grammar & Vocabulary, Reading, Writing corregido, Listening cronometrado y simulacros de Speaking.

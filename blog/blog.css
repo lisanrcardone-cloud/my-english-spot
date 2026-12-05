@@ -244,6 +244,41 @@
 }
 .article__related li { margin-bottom: 0.4rem; }
 
+/* ── FAQ visibles al final del post ─────────────────────── */
+.blog-faq {
+  margin-top: 2.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #e8e4db;
+}
+.blog-faq h2 {
+  font-size: 1.3rem;
+  color: #1a2b4a;
+  margin: 0 0 0.75rem;
+  line-height: 1.3;
+}
+.blog-faq details {
+  border-bottom: 1px solid #e8e4db;
+}
+.blog-faq summary {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0.5rem 0;
+  font-weight: 800;
+  color: #1a2b4a;
+  line-height: 1.4;
+  cursor: pointer;
+}
+.blog-faq summary:focus-visible {
+  outline: 3px solid #65c6f4;
+  outline-offset: 2px;
+}
+.blog-faq details p {
+  color: #333;
+  line-height: 1.8;
+  margin: 0 0 1rem;
+}
+
 /* Galería de slides en posts: una lámina por vista, la siguiente asoma (todos los anchos) */
 .article__gallery { margin: 28px 0; }
 .article__gallery-wrap { position: relative; }
