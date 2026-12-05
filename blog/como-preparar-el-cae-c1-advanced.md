@@ -43,3 +43,17 @@ El CAE se puntúa en una escala de 160 a 210 puntos. A partir de 180 se obtiene 
 - [7 errores que te bajan nota en el Writing del First Certificate (FCE)](https://www.myenglishspotclasses.com/blog/errores-comunes-writing-first-certificate)
 
 - [Cuánto se tarda en preparar el First Certificate (FCE) según tu nivel](https://www.myenglishspotclasses.com/blog/cuanto-se-tarda-en-preparar-first-certificate)
+
+## Preguntas frecuentes
+
+### ¿Qué diferencia hay entre el CAE y el First Certificate (FCE)?
+
+El FCE certifica nivel B2 y el CAE certifica nivel C1, un escalón por encima: textos más largos y complejos, vocabulario más preciso, y mayor exigencia en Writing y Speaking. Si ya tienes el FCE aprobado, el CAE es el siguiente paso natural.
+
+### ¿Cuánto se tarda en preparar el CAE?
+
+Con un B2 consolidado y 2 clases semanales, entre 3 y 6 meses suele ser suficiente para llegar con seguridad a la convocatoria. El punto de partida real (no solo el nivel teórico) es lo que marca la diferencia.
+
+### ¿Qué nivel necesito para empezar a preparar el CAE?
+
+Idealmente un B2 sólido o el First Certificate ya aprobado. Empezar sin ese nivel consolidado suele traducirse en repetir convocatoria.

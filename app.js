@@ -24,6 +24,15 @@ function contar(evento) {
   } catch (e) {}
 }
 
+// Eventos de GA4 declarativos: cualquier elemento con data-gtag-event="nombre"
+// dispara gtag('event', nombre) al hacer clic (sustituye a los onclick inline,
+// que obligaban a 'unsafe-hashes' en el CSP). Un único listener delegado.
+document.addEventListener('click', function (e) {
+  var el = e.target && e.target.closest ? e.target.closest('[data-gtag-event]') : null;
+  if (!el || typeof gtag !== 'function') return;
+  gtag('event', el.getAttribute('data-gtag-event'));
+});
+
 // --- Clarity: detener en entornos que no son producción --------
 (function () {
   var host = window.location.hostname;

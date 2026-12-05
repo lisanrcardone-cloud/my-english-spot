@@ -53,3 +53,17 @@ Fuente: [materiales oficiales de práctica del Aptis, British Council](https://s
 - [Cuánto se tarda en preparar el Aptis según tu nivel de partida](https://www.myenglishspotclasses.com/blog/cuanto-se-tarda-en-preparar-aptis)
 
 - [FCE, CAE o IELTS: qué examen de inglés elegir según tu objetivo](https://www.myenglishspotclasses.com/blog/fce-cae-o-ielts-que-examen-elegir)
+
+## Preguntas frecuentes
+
+### ¿Cuánto dura el examen Aptis en total?
+
+El Aptis General dura unas 2 horas y 40 minutos si haces los 5 componentes: Grammar & Vocabulary (25 min), Reading (35 min), Listening (40 min), Writing (50 min) y Speaking (unos 12 min).
+
+### ¿Cuánto dura el Speaking del Aptis?
+
+El Speaking dura unos 12 minutos y se compone de 4 partes, cada una con su propio tiempo de respuesta.
+
+### ¿Hay que hacer todas las partes del Aptis?
+
+No necesariamente. El Aptis es un examen modular por ordenador, así que según el organismo que te pida el certificado puedes hacer solo algunos componentes o la prueba completa.

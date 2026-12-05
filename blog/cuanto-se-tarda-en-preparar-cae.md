@@ -49,3 +49,13 @@ El CAE se puntúa en una escala de 160 a 210 puntos. A partir de 180 se obtiene 
 - [Cuánto se tarda en preparar el First Certificate (FCE) según tu nivel](https://www.myenglishspotclasses.com/blog/cuanto-se-tarda-en-preparar-first-certificate)
 
 - [Cuánto se tarda en preparar el Aptis según tu nivel de partida](https://www.myenglishspotclasses.com/blog/cuanto-se-tarda-en-preparar-aptis)
+
+## Preguntas frecuentes
+
+### ¿El CAE y el C1 de inglés son lo mismo?
+
+Sí. El CAE (Certificate in Advanced English) es el examen de Cambridge que certifica el nivel C1 de inglés. Cuando alguien busca «sacarse el C1 de inglés» con Cambridge, se refiere al CAE.
+
+### ¿Cuánto se tarda en preparar el CAE?
+
+Con un B2 consolidado y 2 clases semanales, entre 3 y 6 meses suele ser suficiente para llegar con seguridad a la convocatoria. El punto de partida real es lo que marca la diferencia, no una cifra fija para todo el mundo.
