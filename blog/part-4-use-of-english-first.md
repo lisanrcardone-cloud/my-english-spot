@@ -112,6 +112,8 @@ No. La palabra clave va tal cual: si te dan HAVE, no valen had , having ni has .
 
 La Part 4 se entrena con práctica y con alguien que te corrija dónde se te escapa el segundo punto. Si quieres prepararlo con profesores, aquí está nuestra [preparación del First online con clases 1 a 1](https://www.myenglishspotclasses.com/preparacion-first-cambridge).
 
+¿Prefieres otro formato? También tenemos [clases particulares de inglés online](https://www.myenglishspotclasses.com/clases-particulares-ingles-online) con un plan solo para ti y [clases de inglés online en grupo](https://www.myenglishspotclasses.com/clases-ingles-grupales-online) en grupos reducidos.
+
 Fuente del formato: [formato oficial del B2 First, Cambridge English](https://www.cambridgeenglish.org/exams-and-tests/qualifications/first/format/).
 
 ## Sigue leyendo

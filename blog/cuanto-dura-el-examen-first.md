@@ -62,6 +62,8 @@ En el Listening no puedes acelerar ni frenar la grabación. Lo que sí puedes ha
 
 En el Speaking, 14 minutos en pareja pasan volando. Contesta desde el primer momento y reacciona a lo que dice tu compañero: la prueba también evalúa cómo interactúas.
 
+Saber cuánto dura cada parte ayuda a organizarse el día del examen, pero lo que más se nota es practicar con el reloj delante. Puedes hacerlo en [clases particulares de inglés online](https://www.myenglishspotclasses.com/clases-particulares-ingles-online) o en [clases de inglés online en grupo](https://www.myenglishspotclasses.com/clases-ingles-grupales-online).
+
 ## Preguntas frecuentes
 
 ### ¿Cuánto dura el First en total?
@@ -83,6 +85,10 @@ Unos 40 minutos, con cuatro partes y 30 preguntas.
 ### ¿Cuánto dura el Writing del First?
 
 80 minutos (1 hora y 20 minutos) para dos textos: un ensayo obligatorio y otro a elegir entre email, artículo, reseña o informe, según la convocatoria.
+
+### ¿Con cuántos puntos se aprueba el First?
+
+El First se puntúa en la escala de Cambridge English. Con 160 puntos o más apruebas y obtienes el certificado de nivel B2: Grade C de 160 a 172 y Grade B de 173 a 179. Con 180 o más sacas Grade A y el certificado indica nivel C1. Entre 140 y 159 no apruebas el First, pero recibes un certificado de nivel B1.
 
 Saber cuánto dura el examen es la mitad de la cuenta. La otra mitad es cuánto tiempo necesitas para llegar con el nivel: lo tienes en [cuánto se tarda en preparar el First según tu nivel](https://www.myenglishspotclasses.com/blog/cuanto-se-tarda-en-preparar-first-certificate). Y si quieres prepararlo con profesores, aquí está nuestra [preparación del First online con clases 1 a 1](https://www.myenglishspotclasses.com/preparacion-first-cambridge).
 

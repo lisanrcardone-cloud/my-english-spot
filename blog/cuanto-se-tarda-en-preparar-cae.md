@@ -14,6 +14,10 @@ Por Rocío Denti
 
 El CAE es el examen de Cambridge que certifica el C1 de inglés: si buscas "sacarme el C1" con Cambridge, es este examen. Con un B2 consolidado y 2 clases semanales, la preparación suele necesitar entre 3 y 6 meses hasta llegar con seguridad a la convocatoria. El punto de partida real es lo que marca la diferencia, no una cifra fija para todo el mundo.
 
+¿Vas a por el C1 Advanced? Prepáralo online en clases 1 a 1 con nuestros profesores. Empiezas con una clase de prueba gratuita.
+
+[Ver preparación CAE](https://www.myenglishspotclasses.com/preparacion-cae-online)
+
 ## CAE, C1 Advanced, C1 de inglés: es todo lo mismo
 
 Es habitual buscar "cómo sacarme el C1 de inglés" sin saber que el nombre del examen es CAE (Certificate in Advanced English). Cambridge organiza sus certificados según los [niveles de inglés del Marco Común Europeo](https://www.myenglishspotclasses.com/niveles-ingles-examenes) de Referencia: el First Certificate (FCE) certifica B2, y el CAE certifica C1, un escalón por encima.
