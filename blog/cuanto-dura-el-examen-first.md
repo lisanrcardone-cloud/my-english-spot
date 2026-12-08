@@ -92,6 +92,8 @@ El First se puntúa en la escala de Cambridge English. Con 160 puntos o más apr
 
 Saber cuánto dura el examen es la mitad de la cuenta. La otra mitad es cuánto tiempo necesitas para llegar con el nivel: lo tienes en [cuánto se tarda en preparar el First según tu nivel](https://www.myenglishspotclasses.com/blog/cuanto-se-tarda-en-preparar-first-certificate). Y si quieres prepararlo con profesores, aquí está nuestra [preparación del First online con clases 1 a 1](https://www.myenglishspotclasses.com/preparacion-first-cambridge).
 
+Y si ya tienes el First y te piden uno reciente, te explicamos [si caduca el título First y qué hacer en ese caso](https://www.myenglishspotclasses.com/blog/caduca-el-titulo-first).
+
 Fuente: [formato oficial del B2 First, Cambridge English](https://www.cambridgeenglish.org/exams-and-tests/qualifications/first/format/).
 
 ## Sigue leyendo

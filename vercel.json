@@ -104,6 +104,11 @@
       "permanent": false
     },
     {
+      "source": "/blog/caduca-el-titulo-first.html",
+      "destination": "/blog/caduca-el-titulo-first",
+      "permanent": true
+    },
+    {
       "source": "/blog/errores-tipicos-espanoles-ingles.html",
       "destination": "/blog/errores-tipicos-espanoles-ingles",
       "permanent": true

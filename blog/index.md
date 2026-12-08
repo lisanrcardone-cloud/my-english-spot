@@ -15,6 +15,11 @@ Clases grupales
 Motivación
 Inglés del día a día
 
+[Exámenes Cambridge · First
+¿Caduca el título First? Lo que dice Cambridge
+No caduca, pero hay quien pide uno reciente. Lo que dice Cambridge, de dónde salen los dos años y qué hacer.
+8 dic 2026 · 4 min de lectura](https://www.myenglishspotclasses.com/blog/caduca-el-titulo-first)
+
 [Inglés del día a día · Vídeo
 4 errores típicos de los españoles en inglés (con vídeo)
 Actually no es actualmente, cómo decir "me cuesta", el present perfect continuous y el third conditional, explicados en vídeo.
