@@ -41,6 +41,10 @@
       "destination": "/niveles-ingles-examenes.html"
     },
     {
+      "source": "/test-nivel-ingles",
+      "destination": "/test-nivel-ingles.html"
+    },
+    {
       "source": "/clases-ingles-vigo",
       "destination": "/clases-ingles-vigo.html"
     },
@@ -206,6 +210,11 @@
     {
       "source": "/niveles-ingles-examenes.html",
       "destination": "/niveles-ingles-examenes",
+      "permanent": true
+    },
+    {
+      "source": "/test-nivel-ingles.html",
+      "destination": "/test-nivel-ingles",
       "permanent": true
     },
     {

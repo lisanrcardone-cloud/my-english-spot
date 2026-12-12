@@ -77,6 +77,8 @@ CAE · C1 Advanced
 
 ¿No sabes exactamente en qué nivel estás? [Reserva la clase de prueba gratis](https://calendar.app.google/sRYu3JKfnedx8V3v8) y nuestro equipo lo evalúa contigo.
 
+¿Prefieres una primera idea ahora mismo? Haz el [test de nivel de inglés gratis](https://www.myenglishspotclasses.com/test-nivel-ingles): 30 preguntas y el resultado al momento, sin dar tu correo.
+
 Para quién es
 
 ## Clases de inglés online para todos los perfiles
