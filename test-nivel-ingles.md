@@ -70,7 +70,7 @@ Mide gramática, vocabulario y comprensión de frases cortas, de A1 a C1. No mid
 
 ¿Cómo se calcula el nivel?
 
-Hay 6 preguntas por cada nivel, de A1 a C1. Un nivel cuenta como superado con 4 aciertos de 6, y tu resultado es el nivel más alto que superas sin saltarte ninguno de los anteriores.
+Hay 6 preguntas por cada nivel, de A1 a C1. Un nivel cuenta como superado con 4 aciertos de 6, y tu resultado es el nivel más alto que superas.
 
 ¿Puedo recomendar el test a mis alumnos o a mis hijos?
 

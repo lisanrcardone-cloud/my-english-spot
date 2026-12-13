@@ -3,8 +3,8 @@
 // (script-src 'self', sin inline). No usa atributos style (style-src con hashes).
 //
 // 30 preguntas, 6 por nivel (A1, A2, B1, B2, C1), de menos a más difícil.
-// Un nivel se da por superado con 4 de 6 aciertos. El resultado es el último
-// nivel superado sin cortes desde el A1 (si no se supera el A1, sale A1).
+// Un nivel se da por superado con 4 de 6 aciertos. El resultado es el nivel
+// más alto superado (si no se supera ninguno, sale A1).
 (function () {
   'use strict';
 
@@ -200,7 +200,6 @@
     var level = 'A1';
     for (var k = 0; k < LEVELS.length; k++) {
       if (byLevel[LEVELS[k]] >= PASS) level = LEVELS[k];
-      else break;
     }
     return { level: level, total: total, byLevel: byLevel };
   }
