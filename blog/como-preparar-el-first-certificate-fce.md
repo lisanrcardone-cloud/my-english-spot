@@ -56,6 +56,8 @@ Depende de tu nivel de partida. Como orientación práctica:
 
 - Desde C1 pero sin certificar: pocas semanas de familiarización con los tipos de pregunta
 
+Si no tienes claro de qué nivel partes, haz antes nuestro [test de nivel de inglés gratis](https://www.myenglishspotclasses.com/test-nivel-ingles): son 30 preguntas y ves el resultado al momento.
+
 El error más común que veo es prepararlo "por libre" con material genérico de YouTube sin practicar el formato real del examen. El FCE tiene su propia lógica (los tipos de pregunta, las trampas que pone Cambridge, la gestión del tiempo) y eso solo se aprende practicándolo con material oficial.
 
 ¿No sabes en qué nivel estás ahora mismo? En la clase diagnóstica gratuita para el First Certificate evaluamos tu nivel real y diseñamos un plan concreto para tu fecha de examen.
