@@ -70,7 +70,7 @@
     B1: {
       title: 'Nivel orientativo: B1',
       text: 'Te manejas en casi todas las situaciones de un viaje, cuentas experiencias y das tu opinión, aunque todavía con fallos y frases sencillas.',
-      exam: 'Es el punto de partida para preparar el First (B2). Desde un B1 sólido, prepararlo suele llevar entre 6 y 9 meses.',
+      exam: 'Es el punto de partida para preparar el First (B2). Con un B1 sólido, prepararlo suele llevar entre 3 y 6 meses; si tu B1 todavía es flojo, entre 5 y 9.',
       href: '/preparacion-first-cambridge', link: 'Ver la preparación del First'
     },
     B2: {
