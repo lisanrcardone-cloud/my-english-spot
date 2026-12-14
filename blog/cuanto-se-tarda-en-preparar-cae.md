@@ -46,6 +46,8 @@ Tu B2 aún es flojo: lo más rentable es reforzarlo primero. Empezar el CAE sin 
 
 El CAE se puntúa en una escala de 160 a 210 puntos. A partir de 180 se obtiene el Grade C (aprobado, certificado C1); desde 193 el Grade B y desde 200 el Grade A, ambos con más nota dentro del mismo certificado C1. Entre 160 y 179 se certifica nivel B2 en vez de C1, no se suspende sin más, se certifica el nivel real alcanzado. Puedes ver el desglose completo de las 4 partes del examen en [nuestra guía de preparación del CAE desde cero](https://www.myenglishspotclasses.com/blog/como-preparar-el-cae-c1-advanced).
 
+¿Lo que buscas es la nota para aprobar el First (B2)? Te lo explicamos en [¿Con cuántos puntos se aprueba el First?](https://www.myenglishspotclasses.com/blog/cuanto-dura-el-examen-first).
+
 ## Sigue leyendo
 
 - [Cómo preparar el CAE (C1 Advanced) desde cero](https://www.myenglishspotclasses.com/blog/como-preparar-el-cae-c1-advanced)
@@ -62,4 +64,8 @@ Sí. El CAE (Certificate in Advanced English) es el examen de Cambridge que cert
 
 ### ¿Cuánto se tarda en preparar el CAE?
 
-Con un B2 consolidado y 2 clases semanales, entre 3 y 6 meses suele ser suficiente para llegar con seguridad a la convocatoria. El punto de partida real es lo que marca la diferencia, no una cifra fija para todo el mundo.
+Con un B2 consolidado y 2 clases semanales, entre 3 y 6 meses suele ser suficiente para llegar con seguridad a la convocatoria. El punto de partida real es lo que marca la diferencia, no una cifra fija para todo el mundo. En semanas, son unas 13 a 26 semanas de preparación.
+
+### ¿Con cuántos puntos se aprueba el C1 Advanced?
+
+Con 180 puntos. El CAE se puntúa en una escala de 160 a 210: a partir de 180 obtienes el Grade C y el certificado C1. Si sacas entre 160 y 179 no suspendes sin más: se certifica el nivel B2.

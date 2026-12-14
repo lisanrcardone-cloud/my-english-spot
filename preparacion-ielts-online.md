@@ -172,6 +172,10 @@ Preguntas frecuentes
 
 ## Preguntas frecuentes sobre la preparación IELTS online
 
+¿Se puede preparar el IELTS online?
+
+Sí. Las clases son 1 a 1 por videollamada y se adaptan a tu banda objetivo y a tu fecha de examen. Haces simulacros cronometrados de Listening, Reading y Writing, y practicas el Speaking con el mismo formato de entrevista en tres partes del examen real, con corrección al momento. Empiezas con una clase de prueba gratuita para ver tu nivel y preparar tu plan por semanas.
+
 ¿Qué diferencia hay entre IELTS Academic y General Training?
 
 El Academic se pide para estudiar en la universidad o ejercer una profesión regulada; el General Training se usa para trabajar, emigrar o residir en países de habla inglesa. El Listening y el Speaking son iguales en ambos; el Reading y el Writing cambian de formato y temática.
