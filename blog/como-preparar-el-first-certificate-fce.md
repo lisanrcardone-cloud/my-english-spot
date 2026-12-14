@@ -50,7 +50,7 @@ Cada prueba vale el 25% de la nota final. Para aprobar necesitas al menos 160 pu
 
 Depende de tu nivel de partida. Como orientación práctica:
 
-- Desde B1 sólido: entre 6 y 9 meses preparando con regularidad (3–4 horas semanales mínimo)
+- Desde B1 sólido: entre 3 y 6 meses preparando con regularidad (3–4 horas semanales mínimo)
 
 - Desde B2 pero sin hábito de estudio: 3–4 meses de práctica enfocada en el formato del examen
 
@@ -130,7 +130,7 @@ El B2 First es un certificado oficial de Cambridge que acredita nivel B2 según 
 
 ### ¿Cuánto tiempo necesitas para preparar el FCE?
 
-Depende del nivel de partida: desde B1 sólido, entre 6 y 9 meses con 3-4 horas semanales; desde B2 sin hábito de estudio, 3-4 meses de práctica enfocada en el formato del examen; desde C1 sin certificar, pocas semanas de familiarización con los tipos de pregunta.
+Depende del nivel de partida: desde B1 sólido, entre 3 y 6 meses con 3-4 horas semanales; desde B2 sin hábito de estudio, 3-4 meses de práctica enfocada en el formato del examen; desde C1 sin certificar, pocas semanas de familiarización con los tipos de pregunta.
 
 ### ¿Se puede preparar el FCE sin profesor?
 
