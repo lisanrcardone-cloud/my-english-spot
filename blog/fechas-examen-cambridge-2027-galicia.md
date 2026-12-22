@@ -12,7 +12,7 @@ Por Rocío Denti
 23 de diciembre de 2026
 7 min de lectura
 
-Los primeros exámenes Cambridge de 2027 en Galicia son el 14 de enero en Santiago (First y C1 Advanced, inscripción hasta el 28 de diciembre). En Vigo, el C1 empieza el 23 de enero y el First, el 30. A Coruña, Ferrol y Lugo arrancan el 27 de febrero con el First y el 13 de marzo con el C1. En Ourense, el C1 es el 6 de marzo y el First, el 15 de mayo.
+Las primeras fechas del First y del C1 Advanced de 2027 en Galicia son el 14 de enero en Santiago (inscripción hasta el 28 de diciembre). En Vigo, el C1 empieza el 23 de enero y el First, el 30. A Coruña, Ferrol y Lugo arrancan el 27 de febrero con el First y el 13 de marzo con el C1. En Ourense, el C1 es el 6 de marzo y el First, el 15 de mayo.
 
 Última comprobación: 22 de diciembre de 2026 , en la web de cada centro. Los centros añaden, cambian y a veces cancelan convocatorias durante el año. Antes de organizarte o de pagar, confirma la fecha en el enlace que tienes en cada ciudad.
 
@@ -59,7 +59,7 @@ Examen Inscripción
 
 ### Ourense
 
-Organiza School of English Studies (Exams Ourense), en papel. De momento solo hay una fecha del First general. Fuente: [fechas de Exams Ourense](https://examsourense.com/fechas-y-precios/).
+Organiza School of English Studies (Exams Ourense), en papel. De momento solo hay una fecha del First general. El calendario no indica la sede de cada fecha: confirma el lugar con el centro. Fuente: [fechas de Exams Ourense](https://examsourense.com/fechas-y-precios/).
 
 Examen Speaking Inscripción
 
@@ -112,7 +112,7 @@ Examen Inscripción
 
 ### Ourense
 
-En papel, con el Speaking el día antes en las cinco convocatorias. Fuente: [fechas de Exams Ourense](https://examsourense.com/fechas-y-precios/).
+En papel, con el Speaking el día antes en las cinco convocatorias. El calendario no indica la sede de cada fecha: confirma el lugar con el centro. Fuente: [fechas de Exams Ourense](https://examsourense.com/fechas-y-precios/).
 
 Examen Speaking Inscripción
 
@@ -166,7 +166,7 @@ Examen Dónde Inscripción
 
 ### Ourense
 
-Todas en papel. Fuente: [fechas de Exams Ourense](https://examsourense.com/fechas-y-precios/).
+Todas en papel. El calendario no indica la sede de cada fecha: confirma el lugar con el centro. Fuente: [fechas de Exams Ourense](https://examsourense.com/fechas-y-precios/).
 
 Examen Speaking Inscripción
 
