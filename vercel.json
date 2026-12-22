@@ -108,6 +108,11 @@
       "permanent": false
     },
     {
+      "source": "/blog/fechas-examen-cambridge-2027-galicia.html",
+      "destination": "/blog/fechas-examen-cambridge-2027-galicia",
+      "permanent": true
+    },
+    {
       "source": "/blog/caduca-el-titulo-first.html",
       "destination": "/blog/caduca-el-titulo-first",
       "permanent": true
