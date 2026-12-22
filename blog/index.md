@@ -15,6 +15,11 @@ Clases grupales
 Motivación
 Inglés del día a día
 
+[Exámenes Cambridge · First y CAE
+Fechas de examen Cambridge 2027 en Galicia: First y CAE
+Cuándo es el First y el C1 en Vigo, A Coruña, Santiago, Ourense y Lugo, hasta cuándo te puedes inscribir y dónde se hace el IELTS.
+23 dic 2026 · 7 min de lectura](https://www.myenglishspotclasses.com/blog/fechas-examen-cambridge-2027-galicia)
+
 [Exámenes Cambridge · First
 ¿Caduca el título First? Lo que dice Cambridge
 No caduca, pero hay quien pide uno reciente. Lo que dice Cambridge, de dónde salen los dos años y qué hacer.

@@ -94,6 +94,8 @@ Saber cuánto dura el examen es la mitad de la cuenta. La otra mitad es cuánto 
 
 Y si ya tienes el First y te piden uno reciente, te explicamos [si caduca el título First y qué hacer en ese caso](https://www.myenglishspotclasses.com/blog/caduca-el-titulo-first).
 
+Si te toca elegir convocatoria, tenemos las [fechas de examen del First en Galicia en 2027](https://www.myenglishspotclasses.com/blog/fechas-examen-cambridge-2027-galicia), ciudad por ciudad.
+
 Fuente: [formato oficial del B2 First, Cambridge English](https://www.cambridgeenglish.org/exams-and-tests/qualifications/first/format/).
 
 ## Sigue leyendo
