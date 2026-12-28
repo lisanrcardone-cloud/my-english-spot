@@ -12,7 +12,7 @@ Por Rocío Denti
 23 de diciembre de 2026
 7 min de lectura
 
-Las primeras fechas del First y del C1 Advanced de 2027 en Galicia son el 14 de enero en Santiago (inscripción hasta el 28 de diciembre). En Vigo, el C1 empieza el 23 de enero y el First, el 30. A Coruña, Ferrol y Lugo arrancan el 27 de febrero con el First y el 13 de marzo con el C1. En Ourense, el C1 es el 6 de marzo y el First, el 15 de mayo.
+En Vigo, la primera fecha de 2027 del C1 Advanced es el 23 de enero y la del First, el 30. En Santiago son el 14 de enero, pero la inscripción de esa convocatoria se cierra el 28 de diciembre. A Coruña, Ferrol y Lugo arrancan el 27 de febrero con el First y el 13 de marzo con el C1. En Ourense, el C1 es el 6 de marzo y el First, el 15 de mayo.
 
 Última comprobación: 22 de diciembre de 2026 , en la web de cada centro. Los centros añaden, cambian y a veces cancelan convocatorias durante el año. Antes de organizarte o de pagar, confirma la fecha en el enlace que tienes en cada ciudad.
 

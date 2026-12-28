@@ -104,7 +104,7 @@ Si dudas entre estudiar por tu cuenta en grupo con otras personas en la misma si
 
 ## ¿Cada cuánto se convoca el examen?
 
-Cambridge ofrece varias convocatorias al año. En España las fechas más habituales son en marzo, junio y noviembre, aunque depende del centro examinador de tu ciudad. Puedes presentarte tantas veces como quieras, no hay límite de intentos ni penalización por repetir.
+Cambridge ofrece varias convocatorias al año. En España las fechas más habituales son en marzo, junio y noviembre, aunque depende del centro examinador de tu ciudad. Si te examinas en Galicia, tienes aquí las [fechas del First y el C1 de 2027 en Vigo, A Coruña, Santiago, Ourense y Lugo](https://www.myenglishspotclasses.com/blog/fechas-examen-cambridge-2027-galicia). Puedes presentarte tantas veces como quieras, no hay límite de intentos ni penalización por repetir.
 
 Dicho esto, prepararte bien para la primera convocatoria que elijas es siempre mejor opción que ir "a ver qué pasa" y repetir. El examen tiene un coste (entre 150€ y 200€ según centro) y una carga emocional real. Merece la pena llegar preparado.
 
