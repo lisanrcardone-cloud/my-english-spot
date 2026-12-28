@@ -54,6 +54,10 @@ Pasado ese plazo, puedes pedir un certifying statement , un documento que univer
 
 No. Cambridge dice en su web que su certificado no caduca. Los dos años son la validez que IELTS recomienda para sus propios resultados, no para el First. Algunas universidades, empresas u organismos fijan su propio límite de antigüedad: es un requisito suyo, no una caducidad del título.
 
+### ¿Caducan el B1 y el C1 de Cambridge?
+
+Tampoco. La respuesta de Cambridge vale para todos sus títulos, del A2 Key al C2 Proficiency, así que ni el B1 Preliminary ni el C1 Advanced caducan. Como con el First, quien te pide el título puede poner su propio límite de antigüedad.
+
 ### ¿Puede una universidad o una empresa pedirme un First reciente?
 
 Sí. Según Cambridge, las universidades, los centros de estudios y las empresas eligen durante cuánto tiempo aceptan los resultados. Por eso conviene leer siempre sus requisitos antes de presentar el título.
