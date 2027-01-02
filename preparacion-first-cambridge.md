@@ -82,7 +82,7 @@ Si tu objetivo es aprobar el FCE en tu próxima convocatoria, estas clases son p
 ### Primera vez que te presentas Tienes el examen en verano y quieres hacerlo bien desde el primer intento. Un plan organizado semana a semana es lo que necesitas.
 
 Primera convocatoria
-Verano 2026
+Verano 2027
 
 ### Ya te presentaste y no aprobaste Sabes qué partes fallaron. Atacamos exactamente esos puntos sin perder tiempo en lo que ya dominas. El segundo intento es más eficiente.
 
